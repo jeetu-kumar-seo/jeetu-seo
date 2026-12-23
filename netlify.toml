@@ -1,0 +1,18 @@
+# Static website: no build command needed. Upload these files to the repository root.
+[build]
+  publish = "."
+
+# Let the actual static HTML files keep their canonical .html URLs.
+[build.processing]
+  skip_processing = true
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

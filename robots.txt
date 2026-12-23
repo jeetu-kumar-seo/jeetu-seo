@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeetu-seo.netlify.app/sitemap.xml
